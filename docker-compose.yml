@@ -2,6 +2,6 @@ services:
   app:
     build: .
     ports:
-      - "3000:3000"
+      - "3005:3005"
     restart: always
     container_name: propelliq-ai

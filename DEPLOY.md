@@ -55,15 +55,15 @@ sudo docker compose up -d --build
 
 ## 4. Firewall Configuration
 
-Ensure port 3000 is open.
+Ensure port 3005 is open.
 
 ```bash
 # If using UFW
-sudo ufw allow 3000/tcp
+sudo ufw allow 3005/tcp
 sudo ufw reload
 ```
 
-**Your app should now be accessible at `http://<your-server-ip>:3000`**
+**Your app should now be accessible at `http://<your-server-ip>:3005`**
 
 ## Managing the App
 
